@@ -1,0 +1,61 @@
+{
+  "todos": [
+    {
+      "id": "t1",
+      "text": "Set up your API keys in .env.local",
+      "done": false,
+      "pri": "hi"
+    },
+    {
+      "id": "t2",
+      "text": "Customize branding in lib/config.ts",
+      "done": false,
+      "pri": "hi"
+    },
+    {
+      "id": "t3",
+      "text": "Add your first real objective",
+      "done": false,
+      "pri": ""
+    },
+    {
+      "id": "t4",
+      "text": "Rename default projects to yours",
+      "done": false,
+      "pri": ""
+    }
+  ],
+  "builds": [
+    {
+      "id": "b1",
+      "name": "Project Alpha",
+      "tag": "v0.1.0",
+      "status": "active"
+    },
+    {
+      "id": "b2",
+      "name": "Side Quest",
+      "tag": "beta",
+      "status": "active"
+    },
+    {
+      "id": "b3",
+      "name": "Idea Vault",
+      "tag": "concept",
+      "status": "standby"
+    }
+  ],
+  "logs": [
+    {
+      "ts": "2026-01-01 09:00:00",
+      "lvl": "info",
+      "msg": "Command center initialized · awaiting configuration"
+    },
+    {
+      "ts": "2026-01-01 09:00:01",
+      "lvl": "ok",
+      "msg": "Template loaded · open AGENTS.md and ask your agent to personalize"
+    }
+  ],
+  "updatedAt": "2026-01-01T09:00:01.000Z"
+}
